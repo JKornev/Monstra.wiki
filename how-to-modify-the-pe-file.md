@@ -1,0 +1,1 @@
+thanks !!could you write some example for modify pe file..thanks again
